@@ -1,0 +1,11 @@
+:root { --brand:#1e8a4d; }
+.navbar-brand span { font-weight:600; }
+.card-img-top { object-fit: cover; height: 200px; }
+.btn-primary, .bg-primary { background-color: var(--brand) !important; border-color: var(--brand) !important; }
+.text-brand { color: var(--brand); }
+
+#search-results {
+    width: 100%;
+    max-height: 200px;
+    overflow-y: auto;
+}
